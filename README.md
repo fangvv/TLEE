@@ -10,6 +10,16 @@ This is the source code for our paper: **TLEE: Temporal-wise and Layer-wise Earl
 
 This work was published by IEEE IoTJ (IEEE Internet of Things Journal). Click [here](https://doi.org/10.1109/JIOT.2023.3293506) for our paper.
 
+## Motivation
+
+![Motivation of TLEE](figures/motivation.png)
+
+## Architecture Overview
+
+![Overview of the TLEE framework](figures/overview.png)
+
+The figure illustrates the overall TLEE framework, which is composed of the gating module, the branch module, and the feature reuse module described in the [Core Modules](#core-modules) section.
+
 ## Required software
 
 - Python 3.6+
@@ -56,6 +66,7 @@ TLEE/
 ├── log/
 │ └── _log.py
 ├── env_config/ # Conda environment spec
+├── figures/ # Paper figures used in this README
 ├── main.py # Main entry: train/eval with branch heads
 ├── train_basemodel.py # Train a plain backbone (no early exit)
 ├── test.py # Quick CPU latency baseline
@@ -181,6 +192,10 @@ bash cloud_time_test.sh
 | `model` | `useFeatureFunc` | Enable / disable the Feature Reuse Module |
 | `model` | `useGateFunc` | Enable / disable the temporal gating module |
 | `checkpoint` | `init` | Path to pretrained backbone weights |
+
+## Visualization
+
+![Visualization of TLEE](figures/visualization.png)
 
 ## ⭐ Star
 
